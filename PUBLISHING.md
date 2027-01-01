@@ -15,6 +15,7 @@
 | 必需依赖 | MineColonies `1.20.1-1.1.1197+`、Xaero's World Map `1.42.0+`、XaeroLib `1.5.0` |
 | 源码仓库 | <https://github.com/DiorHoly/xaeroclaims> |
 | 问题反馈 | <https://github.com/DiorHoly/xaeroclaims/issues> |
+| 图标资源 | `artwork/xaeroclaims-icon-512.png`（平台上传）；`src/main/resources/icon.png`（模组内） |
 | 许可证 | 当前为 `All Rights Reserved`（如计划开源，请先在仓库添加许可证文件并同步修改平台选项） |
 
 ## 一句话概述
@@ -155,6 +156,7 @@ Remove any older version of the mod before installing a new JAR.
 - [x] 仓库已去除旧品牌前缀，统一使用 `Xaero Claims` / `xaeroclaims`
 - [x] 源码已通过 Gradle 构建，模组元数据、Mixin 配置与语言文件命名一致
 - [x] GitHub 仓库已公开，可直接作为源码与问题反馈链接
+- [x] 已设计并导出原创图标（512px 平台版、1024px 母版及 256/128/64px 派生尺寸），并接入模组列表
 - [ ] 发布前进行一次游戏内实机确认：地图高亮可见、颜色正常、悬停提示显示殖民地名称
 - [ ] 决定并添加开源许可证（当前为 `All Rights Reserved`，如不计划开源可保持现状）
 - [ ] 将构建好的 `xaeroclaims-1.0.2.jar` 上传到发布平台或创建 GitHub Release

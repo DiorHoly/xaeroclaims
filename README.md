@@ -1,3 +1,5 @@
+<p align="center"><img src="artwork/xaeroclaims-icon-256.png" width="180" alt="Xaero Claims 图标"></p>
+
 # Xaero Claims
 
 在 **Xaero's World Map（世界地图）** 上高亮显示 **MineColonies（殖民地）** 已认领的区块。
@@ -71,6 +73,14 @@ Windows 下可使用 `gradlew.bat`。构建产物位于 `build/libs/xaeroclaims-
 - 远程服务器未安装本模组时，无法显示客户端从未收到过的认领数据。
 - 仅支持 Xaero 全屏世界地图，不支持 Xaero 小地图色块。
 - 本模组与 MineColonies、Xaero's World Map、XaeroLib 的作者无关，也未获得其背书。
+
+## 图标
+
+图标由本仓库的 [artwork/make_icon.py](artwork/make_icon.py) 程序化绘制：深蓝地图网格上，金色边框圈出被认领的翠绿区块，中央的皇冠定位标记代表殖民地据点。
+
+- 模组列表图标：`src/main/resources/icon.png`（256×256，由 `mods.toml` 的 `logoFile` 引用）
+- 公共平台上传：`artwork/xaeroclaims-icon-512.png`
+- 母版与其他尺寸：`artwork/xaeroclaims-icon-1024.png`、`xaeroclaims-icon-256.png`、`xaeroclaims-icon-128.png`、`xaeroclaims-icon-64.png`
 
 ## 问题反馈
 
