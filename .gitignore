@@ -1,0 +1,10 @@
+.gradle/
+build/
+run/
+out/
+.idea/
+*.iml
+*.log
+
+# Third-party dependency jars are supplied locally and not redistributed.
+libs/*.jar

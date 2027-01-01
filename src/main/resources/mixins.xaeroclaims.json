@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "io.github.diorholy.xaeroclaims.client.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "WorldMapSessionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
